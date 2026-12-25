@@ -1,0 +1,5 @@
+50/200 episodes, 50 attempts, 2471 frames
+100/200 episodes, 100 attempts, 4653 frames
+150/200 episodes, 152 attempts, 6752 frames
+200/200 episodes, 203 attempts, 9627 frames
+Recorded 200 episodes in 42.7s

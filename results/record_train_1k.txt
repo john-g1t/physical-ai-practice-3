@@ -1,0 +1,21 @@
+50/1000 episodes, 50 attempts, 2390 frames
+100/1000 episodes, 100 attempts, 4646 frames
+150/1000 episodes, 151 attempts, 7013 frames
+200/1000 episodes, 201 attempts, 9155 frames
+250/1000 episodes, 251 attempts, 11929 frames
+300/1000 episodes, 303 attempts, 13754 frames
+350/1000 episodes, 353 attempts, 15408 frames
+400/1000 episodes, 403 attempts, 17767 frames
+450/1000 episodes, 453 attempts, 19770 frames
+500/1000 episodes, 505 attempts, 22292 frames
+550/1000 episodes, 555 attempts, 24284 frames
+600/1000 episodes, 605 attempts, 27242 frames
+650/1000 episodes, 655 attempts, 29203 frames
+700/1000 episodes, 705 attempts, 31311 frames
+750/1000 episodes, 756 attempts, 33703 frames
+800/1000 episodes, 806 attempts, 35749 frames
+850/1000 episodes, 856 attempts, 38081 frames
+900/1000 episodes, 907 attempts, 40720 frames
+950/1000 episodes, 957 attempts, 43495 frames
+1000/1000 episodes, 1007 attempts, 45763 frames
+Recorded 1000 episodes in 176.8s

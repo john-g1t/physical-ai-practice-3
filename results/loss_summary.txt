@@ -1,0 +1,2 @@
+bc_1k: epochs=100, final_train=0.001858, final_eval=0.038702, best_eval=0.038702, best_epoch=100
+bc_10k: epochs=100, final_train=0.001719, final_eval=0.018183, best_eval=0.018064, best_epoch=97

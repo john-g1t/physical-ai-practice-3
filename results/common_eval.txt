@@ -1,0 +1,6 @@
+Loaded 200 episodes, 9627 steps from dataset/eval_native
+Cached 9627 video frames on cuda
+logs/bc_1k/checkpoints/best.pt: MSE=0.038701
+logs/bc_1k/checkpoints/last.pt: MSE=0.038701
+logs/bc_10k/checkpoints/best.pt: MSE=0.021426
+logs/bc_10k/checkpoints/last.pt: MSE=0.021614

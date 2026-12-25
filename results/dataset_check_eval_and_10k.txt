@@ -1,0 +1,6 @@
+dataset/eval_native: episodes=200, frames=9627, fps=20
+keys: ['action', 'episode_index', 'frame_index', 'index', 'observation.images.front', 'observation.state', 'task', 'task_index', 'timestamp']
+image=(3, 84, 84) torch.float32, action=(8,)
+dataset/train_10k: episodes=10000, frames=456149, fps=20
+keys: ['action', 'episode_index', 'frame_index', 'index', 'observation.images.front', 'observation.state', 'task', 'task_index', 'timestamp']
+image=(3, 84, 84) torch.float32, action=(8,)
